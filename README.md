@@ -1,5 +1,3 @@
-# OS Assignment
-
 # Project structure
 
 ```bash
